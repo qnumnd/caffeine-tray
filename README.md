@@ -34,3 +34,11 @@ Run `git pull`, then run `publish.ps1` again.
 ## Uninstall
 
 Quit Caffeine, delete `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Caffeine.lnk`, then delete the folder.
+
+## Acknowledgements
+
+Inspired by [cttynul/caffeine](https://github.com/cttynul/caffeine), the PowerShell script whose F15-keypress approach this app builds on.
+
+## License
+
+[MIT](LICENSE)
