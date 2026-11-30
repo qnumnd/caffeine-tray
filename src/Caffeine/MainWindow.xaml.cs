@@ -79,7 +79,7 @@ public sealed partial class MainWindow : Window
         PlaceNear(anchor);
         Activate();
         SetForegroundWindow(_hwnd);
-        AwakeToggle.Focus(FocusState.Programmatic);
+        AwakeToggle.Focus(FocusState.Pointer); // Space still toggles; no focus ring until Tab
     }
 
     private void HideFlyout() => AppWindow.Hide();

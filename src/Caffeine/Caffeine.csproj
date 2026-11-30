@@ -19,6 +19,8 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Assets\Caffeine.ico</ApplicationIcon>
     <Product>Caffeine</Product>
+    <Version>1.0.0</Version>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
     <AssemblyTitle>Caffeine</AssemblyTitle>
     <Description>Keeps your PC awake</Description>
   </PropertyGroup>
@@ -33,7 +35,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.*" />
+    <!-- Only the WinUI component, not the metapackage (which also ships ~40 MB of AI/ML runtimes) -->
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="1.8.*" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.*" />
   </ItemGroup>
 
